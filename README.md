@@ -48,3 +48,7 @@ Use the sidebar to upload a SQLite database, then explore its schema, enter a SQ
 The SQL editor accepts one statement at a time: `SELECT`, `WITH`, or `EXPLAIN`, along with `SHOW TABLES`, `SHOW VIEWS`, `SHOW COLUMNS FROM`, `DESCRIBE`, `DESC`, and selected read-only `PRAGMA` inspection commands.
 
 Queries run read-only, have a 15-second execution limit, and display at most 1,000 rows. The app expects a self-contained SQLite database file; WAL sidecar files are not supported. Query history lasts only for the current Streamlit session.
+
+## Test SQL data set 
+
+https://github.com/fracpete/employees-db-sqlite
